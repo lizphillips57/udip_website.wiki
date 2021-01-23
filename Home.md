@@ -7,4 +7,4 @@ The command line code for doing the equivalent should look like this (linux)
 
 Git pull fetches and merges with the origin branch, which has been specified as master in this case. If you do not want to do this, use git fetch instead.
 You may need to 
-2. 
+1.  Have to fetch origin before publishing on the server. This requires cyberduck or some other ssh client, and publishing to github does not automatically change that.
