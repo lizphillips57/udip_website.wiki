@@ -1,4 +1,4 @@
-### Git Pull:
+### Git Pull
 
 1. Before starting to work on the code, fetch origin from the master branch and pull on the GitHub desktop application.
 
