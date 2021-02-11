@@ -1,6 +1,7 @@
 # Front Page
 ## News Feed
 > If necessary, remove the `<img ... >`
+> The card columns is optional
 
 ```html
 <div class='card-columns'>
