@@ -5,7 +5,6 @@
 ### Academic Help:
 > things related to physics, tutoring, finding textbooks, ??
 - CLAS
-- Physics Discord Textbook library (can we put this on the website?)
 - Course search: <https://my.sa.ucsb.edu/public/curriculum/coursesearch.aspx>
 - Advisors - physics dept, ucsb, ??
 - Math help sessions
