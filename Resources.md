@@ -11,6 +11,7 @@
 - DSP application: <https://dsp.sa.ucsb.edu/prospective-students/apply>
 - Teaching Assignments <https://www.physics.ucsb.edu/resources/teachingassignments>
 - Academic and Staff advising program <https://www.hr.ucsb.edu/asap>
+- KITP symposium links
 
 ### UCSB:
 > general climate, idk
