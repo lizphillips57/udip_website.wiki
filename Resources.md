@@ -8,6 +8,9 @@
 - Course search: <https://my.sa.ucsb.edu/public/curriculum/coursesearch.aspx>
 - Advisors - physics dept, ucsb, ??
 - Math help sessions
+- DSP application: <https://dsp.sa.ucsb.edu/prospective-students/apply>
+- Teaching Assignments <https://www.physics.ucsb.edu/resources/teachingassignments>
+- Academic and Staff advising program <https://www.hr.ucsb.edu/asap>
 
 ### UCSB:
 > general climate, idk
@@ -20,6 +23,7 @@
 > food access, financial aid, etc.
 - UCSB Basic Needs: <https://food.ucsb.edu/>
 - UCSB CalFresh: <https://food.ucsb.edu/calfresh>
+- CARE
 
 ### Skills:
 > coding, etc. with emphasis on resources relevant to physics students (looking for employment/research?)
@@ -38,4 +42,5 @@
 - Society for Advancement of Chicanos and native Americans in Science (SACNAS): <http://www.ucsbsacnas.org/>
 - Society of Women Engineers (SWE): <https://ucsbswe.weebly.com/>
 - Los Ingenieros (SI): (SHPE?) <http://www.ucsblosingenieros.org/>
+- UCSB Physics Discord
 
