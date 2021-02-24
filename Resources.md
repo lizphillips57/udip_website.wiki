@@ -12,6 +12,7 @@
 - Teaching Assignments <https://www.physics.ucsb.edu/resources/teachingassignments>
 - Academic and Staff advising program <https://www.hr.ucsb.edu/asap>
 - KITP symposium links
+- https://web.gogaucho.app/gold/#/
 
 ### UCSB:
 > general climate, idk
