@@ -27,6 +27,7 @@ If you do not want to do this, use git fetch instead.
 ### Publishing
 Only applies to owner.
 
-1.  Fetch origin before publishing on the server. This requires cyberduck or some other ssh client, and publishing to github does not automatically change that.
-2. Connect to the VPN or eduroam if trying to access the server.
-3. Fetching origin does seem to update the files on my computer, but the upload this time did not update the files on cyberduck. Second time worked.
+1. Fetch origin from github.
+2. Connect to the school VPN before attempting to access the server.
+3. Using Cyberduck or another SSH client of choice, connect to the server at web.physics.ucsb.edu and login with the UDIP access information.
+4. Upload files that have changed since the last server update, as necessary.
